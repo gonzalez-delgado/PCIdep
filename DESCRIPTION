@@ -1,7 +1,7 @@
 Package: PCIdep
 Type: Package
 Title: Post-clustering inference under dependence
-Version: 0.1.0
+Version: 1.0.0
 Description: PCIdep extends the framework introduced in the R packages clusterpval and KMeansInference for arbitrary dependence structures between observations and features.
 Encoding: UTF-8
 Imports: matrixNormal, Matrix, stats, KmeansInference, clusterpval, intervals, fastcluster, future.apply

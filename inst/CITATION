@@ -20,6 +20,6 @@ bibentry(
   title = "PCIdep: Post-clustering inference under dependence",
   author = person("Javier", "González-Delgado"),
   year = "2026",
-  note = "R package version 0.1.0",
+  note = paste("R package version", meta$Version),
   url = "https://github.com/gonzalez-delgado/PCIdep"
 )
